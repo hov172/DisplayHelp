@@ -1,4 +1,4 @@
-# DisplayHelp
+# <img src="docs/images/app-icon.png" width="48" align="top" alt=""> DisplayHelp
 
 [![Latest release](https://img.shields.io/badge/release-0.8.1_(155)-2ea44f)](https://github.com/hov172/DisplayHelp/releases/latest)
 [![macOS 14+](https://img.shields.io/badge/macOS-14_Sonoma_or_later-000000?logo=apple)](#install)
