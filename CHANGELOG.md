@@ -4,6 +4,11 @@ All notable changes to DisplayHelp. The format follows Keep a Changelog; version
 
 ## [Unreleased]
 
+## [0.9.0] - 2026-12-21
+
+- Screen Layout: drag a screen to reposition it, or drag the menu bar strip to another screen to make it the main display. A screen stays at any offset you drop it, snapping to the positions Place… offers when close, with the same Keep/Revert confirmation.
+- Screen Layout is taller and its menu bar strip larger. Place… greys out positions that would overlap a screen or leave one detached.
+
 ## [0.8.1] - 2026-10-23
 
 - Documentation audit: README, user guide, FAQ, troubleshooting, rollout, data files, architecture and contributing notes brought in line with 0.8.0 (microphones, Output Volume picker, menu bar icon colors, Intel EDID Cap, Check for Update network note). Menu, layout, mirrored, Output Volume, Microphone, More Controls, data-actions and localized screenshots re-rendered from 0.8.0; new menu bar icon strip. The capture harness (`scripts/preview-redesign.py`) works with the current SwiftPM build layout and links the shared updater module.

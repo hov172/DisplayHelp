@@ -1,6 +1,6 @@
 # DisplayHelp user guide
 
-For **DisplayHelp 0.8.1 (155)**. Feedback and suggestions are welcome.
+For **DisplayHelp 0.9.0 (160)**. Feedback and suggestions are welcome.
 
 Control by control. The [README](../README.md) is the short version; this is the complete one.
 
@@ -75,6 +75,8 @@ Colored icons are drawn as a stroked outline so the color survives the menu bar;
 <p align="center">
   <a href="images/identify-displays.png"><img src="images/identify-displays.png" width="420" alt="DisplayHelp 0.6.6 temporary identification label with sample display names"></a>
 </p>
+
+**Arrange by dragging:** with extended screens, drag a screen in Screen Layout to where it sits on your desk. A dashed outline shows where it will land. A screen can rest at any offset along another screen's edge, and snaps to the top, center or bottom (left, center or right) positions when you drop it close to one. Drag the menu bar strip onto another screen to make it the main display. Every drop asks you to **Keep Changes** or Revert. Mirrored screens cannot be dragged, and positions that would overlap a screen or leave one detached are not offered.
 
 **Identify Displays:** When an external display is connected, use the button in the Screen Layout header to show matching numbers and names on each desktop for five seconds. Mirrored screens share the same numbered group. Labels let clicks pass through and disappear automatically, or when the display configuration changes. This does not change display settings.
 
@@ -290,7 +292,7 @@ Adjust the slider or use **Mute / Unmute** when supported. Outputs that do not e
 ### Microphone
 
 <p align="center">
-  <a href="images/microphone.png"><img src="images/microphone.png" width="440" alt="DisplayHelp 0.8.0: Microphone picker showing MacBook Pro Microphone"></a>
+  <a href="images/microphone.png"><img src="images/microphone.png" width="440" alt="DisplayHelp 0.9.0: Microphone picker showing MacBook Pro Microphone"></a>
 </p>
 
 Below Output Volume. The Mac's default input right now, switchable here like Sound › Input; it follows changes made elsewhere. When the Mac has no input at all, the box says "No microphone detected." It remembers nothing by itself: to make a mic follow a display, use the Mic row under that display's More Controls. A full-setup profile does record which microphone was active when it was saved and selects it on load; when a profile has one, it wins over the per-display Mic rows.
@@ -397,7 +399,7 @@ Remembered per display and re-applied on every reconnect. Ignored when the lid i
 panel to lead.
 
 <p align="center">
-  <a href="images/more-controls.png"><img src="images/more-controls.png" width="440" alt="DisplayHelp 0.8.0: More Controls open on an external display with Refresh Rate, Audio, Mic, HDCP, Rotation, Signal Cap, Contrast and Monitor Volume"></a>
+  <a href="images/more-controls.png"><img src="images/more-controls.png" width="440" alt="DisplayHelp 0.9.0: More Controls open on an external display with Refresh Rate, Audio, Mic, HDCP, Rotation, Signal Cap, Contrast and Monitor Volume"></a>
 </p>
 
 ### Audio (externals)
@@ -571,6 +573,8 @@ The numbered layout preview above the cards shows screen geometry, the main disp
 check layouts with different screen sizes; placement is controlled by the menus rather than dragging the preview.
 
 The placement and rotation readouts show the actual setup without opening a menu. For example, **Left of Built-in Display · Top aligned** on an external card means that external is left of the laptop. Using Left on the built-in card instead places the laptop left of the external. Nonstandard geometry shows **Custom position**.
+
+You can also arrange screens by dragging them in **Screen Layout**; a free offset reads **Custom position** on the card. Choices in Place… that would overlap a screen or leave one detached are greyed out.
 
 Place… is hidden while mirrored or when only one display is connected. The readout shows **Mirrored desktop** or **Only display** and still reports rotation.
 
