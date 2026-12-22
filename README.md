@@ -1,6 +1,6 @@
 # <img src="docs/images/app-icon.png" width="48" align="top" alt=""> DisplayHelp
 
-[![Latest release](https://img.shields.io/badge/release-0.9.0_(160)-2ea44f)](https://github.com/hov172/DisplayHelp/releases/latest)
+[![Latest release](https://img.shields.io/badge/release-0.9.1_(162)-2ea44f)](https://github.com/hov172/DisplayHelp/releases/latest)
 [![macOS 14+](https://img.shields.io/badge/macOS-14_Sonoma_or_later-000000?logo=apple)](#install)
 [![Apple Silicon and Intel](https://img.shields.io/badge/Apple_Silicon-%7C_Intel-555555)](#install)
 [![Video guide](https://img.shields.io/badge/YouTube-video_guide_(38_min)-ff0000?logo=youtube&logoColor=white)](https://youtu.be/JUq-EWzM_t8)
@@ -20,21 +20,21 @@ Feedback, bug reports and suggestions are welcome.
 
 ### Downloads
 
-Latest release **0.9.0 (160)** · macOS 14 Sonoma or later · Apple Silicon and Intel · Proprietary, not open source · [What's new](CHANGELOG.md)
+Latest release **0.9.1 (162)** · macOS 14 Sonoma or later · Apple Silicon and Intel · Proprietary, not open source · [What's new](CHANGELOG.md)
 
 | Asset | Download |
 |---|---|
-| Signed and notarized installer | [DisplayHelp-0.9.0.pkg](https://github.com/hov172/DisplayHelp/releases/download/v0.9.0/DisplayHelp-0.9.0.pkg) |
+| Signed and notarized installer | [DisplayHelp-0.9.1.pkg](https://github.com/hov172/DisplayHelp/releases/download/v0.9.1/DisplayHelp-0.9.1.pkg) |
 | Video guide (38 min, chaptered) | [Watch on YouTube](https://youtu.be/JUq-EWzM_t8) |
-| User guide | [PDF](https://github.com/hov172/DisplayHelp/releases/download/v0.9.0/DisplayHelp-0.9.0-User-Guide.pdf) · [Word](https://github.com/hov172/DisplayHelp/releases/download/v0.9.0/DisplayHelp-0.9.0-User-Guide.docx) |
-| Custom Fixes examples and installation README | [DisplayHelp-0.9.0-Custom-Fixes.zip](https://github.com/hov172/DisplayHelp/releases/download/v0.9.0/DisplayHelp-0.9.0-Custom-Fixes.zip) |
-| Current UI screenshots | [DisplayHelp-0.9.0-Screenshots.zip](https://github.com/hov172/DisplayHelp/releases/download/v0.9.0/DisplayHelp-0.9.0-Screenshots.zip) |
-| MDM profile that pre-approves the updater | [DisplayHelp-BackgroundItems.mobileconfig](https://github.com/hov172/DisplayHelp/releases/download/v0.9.0/DisplayHelp-BackgroundItems.mobileconfig) |
-| SHA-256 checksums | [SHA256SUMS.txt](https://github.com/hov172/DisplayHelp/releases/download/v0.9.0/SHA256SUMS.txt) |
+| User guide | [PDF](https://github.com/hov172/DisplayHelp/releases/download/v0.9.1/DisplayHelp-0.9.1-User-Guide.pdf) · [Word](https://github.com/hov172/DisplayHelp/releases/download/v0.9.1/DisplayHelp-0.9.1-User-Guide.docx) |
+| Custom Fixes examples and installation README | [DisplayHelp-0.9.1-Custom-Fixes.zip](https://github.com/hov172/DisplayHelp/releases/download/v0.9.1/DisplayHelp-0.9.1-Custom-Fixes.zip) |
+| Current UI screenshots | [DisplayHelp-0.9.1-Screenshots.zip](https://github.com/hov172/DisplayHelp/releases/download/v0.9.1/DisplayHelp-0.9.1-Screenshots.zip) |
+| MDM profile that pre-approves the updater | [DisplayHelp-BackgroundItems.mobileconfig](https://github.com/hov172/DisplayHelp/releases/download/v0.9.1/DisplayHelp-BackgroundItems.mobileconfig) |
+| SHA-256 checksums | [SHA256SUMS.txt](https://github.com/hov172/DisplayHelp/releases/download/v0.9.1/SHA256SUMS.txt) |
 
 Homebrew users can `brew install --cask displayhelp` from the `hov172/displayhelp` tap; see [Install](#install).
 
-<sub>Screenshots use sample display data rendered by the production views; the screen diagram shows geometry, not desktop content. Menu captures show 0.6.8 (124); 0.6.9 added a Check for Update… button beside Quit in the footer, and 0.6.10 adds Install to its dialog. Other captures are from 0.6.6 and show controls unchanged in 0.9.0. [Screenshot details](docs/README.md#screenshots).</sub>
+<sub>Screenshots use sample display data rendered by the production views; the screen diagram shows geometry, not desktop content. Menu captures show 0.6.8 (124); 0.6.9 added a Check for Update… button beside Quit in the footer, and 0.6.10 adds Install to its dialog. Other captures are from 0.6.6 and show controls unchanged in 0.9.1. [Screenshot details](docs/README.md#screenshots).</sub>
 
 ## Contents
 
@@ -208,13 +208,13 @@ Every row is described in the [user guide](docs/user-guide.md#display-cards).
 ## Everyday use
 
 <p align="center">
-  <a href="docs/images/more-controls.png"><img src="docs/images/more-controls.png" width="440" alt="DisplayHelp 0.9.0: More Controls open on an external display with Refresh Rate, Audio, Mic, HDCP, Rotation, Signal Cap, Contrast and Monitor Volume"></a>
+  <a href="docs/images/more-controls.png"><img src="docs/images/more-controls.png" width="440" alt="DisplayHelp 0.9.1: More Controls open on an external display with Refresh Rate, Audio, Mic, HDCP, Rotation, Signal Cap, Contrast and Monitor Volume"></a>
 </p>
 
 - **"The picture is wrong, fix it":** open **Troubleshooting → Detect Displays** to rescan and apply the app’s recommendations for resolution, refresh rate and which display leads mirroring.
 - **Mirror or Extend:** two buttons on each external display's card. The one you are on is greyed. The choice is remembered.
 - **Place…:** appears beside the current placement and rotation when displays are extended; put a display left, right, above or below another with edge or center alignment. **Make Main** is inside that menu.
-- **Drag in Screen Layout:** drag a screen to any position along another screen’s edge (it snaps to the positions Place… offers when close), or drag the menu bar strip onto another screen to make it main. Keep or Revert applies as usual. Mirrored screens cannot be moved, and positions that would overlap a screen or leave one detached are skipped by dragging and greyed out in Place….
+- **Drag in Screen Layout:** drag a screen to any position along another screen’s edge (it snaps to the positions Place… offers when close), or drag the menu bar strip onto another screen to make it main. Keep or Revert applies as usual. Hold **Option** and drop one screen onto another to mirror them (the same pairs the Mirror button makes). Mirrored screens cannot be moved, and positions that would overlap a screen or leave one detached are skipped by dragging and greyed out in Place….
 - **Resolution:** lists available sizes and scaling options, filtered by the display's supported-size information when available. On external displays the plain size comes before the HiDPI entry of the same size, and a Signal Cap hides sizes above it. **Refresh Rate** is under **More Controls** when the current size offers more than one rate.
 - **Match Laptop / Best for Display:** under **More Controls** on an external card; one-click recommendations that prefer readable HiDPI modes and 50 Hz or better.
 - **Laptop Leads Mirror:** off by default, so the TV's shape wins. On, the laptop is full-screen and the TV shows side bars.
@@ -285,8 +285,8 @@ Step-by-step instructions with screenshots for each control: [user guide › Dis
 ## Output Volume and Microphone
 
 <p align="center">
-  <a href="docs/images/output-volume.png"><img src="docs/images/output-volume.png" width="440" alt="DisplayHelp 0.9.0: Output Volume with the MacBook Pro Speakers picker, mute and volume slider"></a>
-  <a href="docs/images/microphone.png"><img src="docs/images/microphone.png" width="440" alt="DisplayHelp 0.9.0: Microphone picker showing MacBook Pro Microphone"></a>
+  <a href="docs/images/output-volume.png"><img src="docs/images/output-volume.png" width="440" alt="DisplayHelp 0.9.1: Output Volume with the MacBook Pro Speakers picker, mute and volume slider"></a>
+  <a href="docs/images/microphone.png"><img src="docs/images/microphone.png" width="440" alt="DisplayHelp 0.9.1: Microphone picker showing MacBook Pro Microphone"></a>
 </p>
 
 The **Output Volume** section beneath Screen Layout names the Mac's default output in a picker; choosing another device switches the Mac's default output right away, like Sound › Output. The slider and **Mute / Unmute** appear when the device supports them. Some outputs, commonly HDMI, do not expose software volume; use their physical controls or **Monitor Volume** when the monitor supports DDC/CI. Output Volume is a live system control and is **not saved in profiles**. See [Output Volume](docs/user-guide.md#output-volume).

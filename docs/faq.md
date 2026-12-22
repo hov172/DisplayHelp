@@ -201,7 +201,7 @@ If the saved identity is gone but exactly one input has the same name, that one 
 **Why does choosing Left put the external screen on the right?**
 Place acts on the card you opened. Choosing “Built-in Display left of SAMSUNG” puts the laptop on the left and SAMSUNG on the right. To put SAMSUNG left of the laptop, open Place… on SAMSUNG’s card and choose it left of Built-in Display. The visible placement, alignment and rotation describe the actual setup.
 
-You can also drag the screens in **Screen Layout**: a dashed outline shows where the screen will land. Drag the menu bar strip onto another screen to make it main.
+You can also drag the screens in **Screen Layout**: a dashed outline shows where the screen will land. Drag the menu bar strip onto another screen to make it main. Hold **Option** and drop one screen onto another to mirror them.
 
 ## Can I change the language without changing my Mac?
 

@@ -4,6 +4,10 @@ All notable changes to DisplayHelp. The format follows Keep a Changelog; version
 
 ## [Unreleased]
 
+## [0.9.1] - 2026-12-21
+
+- Screen Layout: hold Option and drop one screen onto another to mirror them.
+
 ## [0.9.0] - 2026-12-21
 
 - Screen Layout: drag a screen to reposition it, or drag the menu bar strip to another screen to make it the main display. A screen stays at any offset you drop it, snapping to the positions Place… offers when close, with the same Keep/Revert confirmation.
