@@ -1,6 +1,6 @@
 # <img src="docs/images/app-icon.png" width="48" align="top" alt=""> DisplayHelp
 
-[![Latest release](https://img.shields.io/badge/release-0.9.1_(162)-2ea44f)](https://github.com/hov172/DisplayHelp/releases/latest)
+[![Latest release](https://img.shields.io/badge/release-0.9.2_(163)-2ea44f)](https://github.com/hov172/DisplayHelp/releases/latest)
 [![macOS 14+](https://img.shields.io/badge/macOS-14_Sonoma_or_later-000000?logo=apple)](#install)
 [![Apple Silicon and Intel](https://img.shields.io/badge/Apple_Silicon-%7C_Intel-555555)](#install)
 [![Video guide](https://img.shields.io/badge/YouTube-video_guide_(38_min)-ff0000?logo=youtube&logoColor=white)](https://youtu.be/JUq-EWzM_t8)
@@ -20,17 +20,17 @@ Feedback, bug reports and suggestions are welcome.
 
 ### Downloads
 
-Latest release **0.9.1 (162)** · macOS 14 Sonoma or later · Apple Silicon and Intel · Proprietary, not open source · [What's new](CHANGELOG.md)
+Latest release **0.9.2 (163)** · macOS 14 Sonoma or later · Apple Silicon and Intel · Proprietary, not open source · [What's new](CHANGELOG.md)
 
 | Asset | Download |
 |---|---|
-| Signed and notarized installer | [DisplayHelp-0.9.1.pkg](https://github.com/hov172/DisplayHelp/releases/download/v0.9.1/DisplayHelp-0.9.1.pkg) |
+| Signed and notarized installer | [DisplayHelp-0.9.2.pkg](https://github.com/hov172/DisplayHelp/releases/download/v0.9.2/DisplayHelp-0.9.2.pkg) |
 | Video guide (38 min, chaptered) | [Watch on YouTube](https://youtu.be/JUq-EWzM_t8) |
-| User guide | [PDF](https://github.com/hov172/DisplayHelp/releases/download/v0.9.1/DisplayHelp-0.9.1-User-Guide.pdf) · [Word](https://github.com/hov172/DisplayHelp/releases/download/v0.9.1/DisplayHelp-0.9.1-User-Guide.docx) |
-| Custom Fixes examples and installation README | [DisplayHelp-0.9.1-Custom-Fixes.zip](https://github.com/hov172/DisplayHelp/releases/download/v0.9.1/DisplayHelp-0.9.1-Custom-Fixes.zip) |
-| Current UI screenshots | [DisplayHelp-0.9.1-Screenshots.zip](https://github.com/hov172/DisplayHelp/releases/download/v0.9.1/DisplayHelp-0.9.1-Screenshots.zip) |
-| MDM profile that pre-approves the updater | [DisplayHelp-BackgroundItems.mobileconfig](https://github.com/hov172/DisplayHelp/releases/download/v0.9.1/DisplayHelp-BackgroundItems.mobileconfig) |
-| SHA-256 checksums | [SHA256SUMS.txt](https://github.com/hov172/DisplayHelp/releases/download/v0.9.1/SHA256SUMS.txt) |
+| User guide | [PDF](https://github.com/hov172/DisplayHelp/releases/download/v0.9.2/DisplayHelp-0.9.2-User-Guide.pdf) · [Word](https://github.com/hov172/DisplayHelp/releases/download/v0.9.2/DisplayHelp-0.9.2-User-Guide.docx) |
+| Custom Fixes examples and installation README | [DisplayHelp-0.9.2-Custom-Fixes.zip](https://github.com/hov172/DisplayHelp/releases/download/v0.9.2/DisplayHelp-0.9.2-Custom-Fixes.zip) |
+| Current UI screenshots | [DisplayHelp-0.9.2-Screenshots.zip](https://github.com/hov172/DisplayHelp/releases/download/v0.9.2/DisplayHelp-0.9.2-Screenshots.zip) |
+| MDM profile that pre-approves the updater | [DisplayHelp-BackgroundItems.mobileconfig](https://github.com/hov172/DisplayHelp/releases/download/v0.9.2/DisplayHelp-BackgroundItems.mobileconfig) |
+| SHA-256 checksums | [SHA256SUMS.txt](https://github.com/hov172/DisplayHelp/releases/download/v0.9.2/SHA256SUMS.txt) |
 
 Homebrew users can `brew install --cask displayhelp` from the `hov172/displayhelp` tap; see [Install](#install).
 
@@ -189,7 +189,7 @@ Click the icon. Top to bottom:
 | Microphone | The Mac's default input in a picker that switches it, like Sound › Input. Remembers nothing; the per-display Mic row is what follows a display. |
 | Display cards | Common controls, the HDCP state at the end of the status line, plus observed placement, alignment and rotation beside Place…. Expand More Controls for refresh rate, recommendations, audio, mic, rotation, Signal Cap, Check HDCP and the rest. |
 | Troubleshooting | Detect Displays (applies recommendations), fixes, Recent Events with Show History File, and Copy Diagnostics. Reset All DisplayHelp Data and Uninstall are under More. |
-| Quit DisplayHelp, Check for Update…, Ayala Solutions · version | Footer; Check for Update… contacts GitHub only when clicked; the version button opens About. |
+| Quit DisplayHelp, Check for Update…, Ayala Solutions · version | Footer (Quit is also on the menu bar icon’s right-click menu); Check for Update… contacts GitHub only when clicked; the version button opens About. |
 
 <p align="center">
   <a href="docs/images/menu.png"><img src="docs/images/menu.png" width="322" alt="Find the control you need"></a>

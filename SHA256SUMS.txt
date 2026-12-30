@@ -1,5 +1,5 @@
-629d24ec9972beb30b86f62204e17cd1c7ca1fea725722274bc8982961283f6f  DisplayHelp-0.9.1.pkg
-2d6620dcd0b147b3dc44f8b6856d125ebd608ff9977e6368662a69604044b000  DisplayHelp-0.9.1-User-Guide.pdf
-0332b16d1cf194d68de2657e782021242bfab2e9515468c49ff61d7994860ada  DisplayHelp-0.9.1-User-Guide.docx
-a78622fae09b25befdf57fa7a7200ce1cc86149868e6f647e7ace0dd1da0bbf9  DisplayHelp-0.9.1-Custom-Fixes.zip
-4a3349f01e6e34d0ebc15691a298bfc1a3e4d5673d42d22aeec46ed9e943eac2  DisplayHelp-0.9.1-Screenshots.zip
+49d064b51e2871f57a869806e3ac0839c25103f53f2a413be2c7207ef0dae0a5  DisplayHelp-0.9.2.pkg
+b527a14ade12bba45bd66e1f40aa4dce28e203f74cd45e48a33d348fd025f7ee  DisplayHelp-0.9.2-User-Guide.pdf
+bc5ead10d9497f51dfed5684c2a0cd9ae3745be8cea4374b33780aebb71cbff1  DisplayHelp-0.9.2-User-Guide.docx
+f8cdd0597fb11f7566bf72ab320e6a57a82e8bafe107e71be0e9fdbd9146aa6e  DisplayHelp-0.9.2-Custom-Fixes.zip
+ac58c5430ae49c5a1273a664f8e4e5bb8d09e660091b8dc81de5df38b939a6c2  DisplayHelp-0.9.2-Screenshots.zip

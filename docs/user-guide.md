@@ -1,6 +1,6 @@
 # DisplayHelp user guide
 
-For **DisplayHelp 0.9.1 (162)**. Feedback and suggestions are welcome.
+For **DisplayHelp 0.9.2 (163)**. Feedback and suggestions are welcome.
 
 Control by control. The [README](../README.md) is the short version; this is the complete one.
 
@@ -725,7 +725,8 @@ Under **Troubleshooting → Recent Events**, collapsed by default. The latest 20
 </p>
 
 After a packaged install the app starts at login for every account on the Mac. To stop that for your account, turn DisplayHelp off in
-System Settings › General › Login Items › Allow in the Background, then open it from Applications when needed. Normally **Quit DisplayHelp** leaves the confirmed setup in place.
+System Settings › General › Login Items › Allow in the Background, then open it from Applications when needed. To quit, use **Quit DisplayHelp** at the bottom of the menu, or right-click (or Control-click) the menu bar icon.
+Normally **Quit DisplayHelp** leaves the confirmed setup in place.
 Quit is disabled while changes are in progress. A system quit request during confirmation first attempts to revert;
 if recovery fails, the app stays open so you can finish recovery. The **Ayala Solutions · ‹version›** link opens the About panel.
 

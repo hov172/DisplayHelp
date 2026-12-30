@@ -4,6 +4,10 @@ All notable changes to DisplayHelp. The format follows Keep a Changelog; version
 
 ## [Unreleased]
 
+## [0.9.2] - 2026-12-30
+
+- Right-click or Control-click the menu bar icon to quit DisplayHelp.
+
 ## [0.9.1] - 2026-12-21
 
 - Screen Layout: hold Option and drop one screen onto another to mirror them.
